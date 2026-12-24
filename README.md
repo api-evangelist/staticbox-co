@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-StaticBox provides a persistent, cloud‑hosted Chrome browser that agents can use to access websites without being blocked as bots. It offers a real Chrome instance with a fixed home IP, enabling AI agents to retrieve pages, screenshots, and interact with sites that normally require a logged‑in user. The service includes a simple API key authentication, a free 7‑day trial, and a low‑cost monthly plan. StaticBox aims to simplify web automation for AI agents, supporting multiple MCP clients and integration with popular AI tools.
+StaticBox provides a persistent, cloud‑hosted Chrome browser that agents can use to access websites without being blocked as bots. It offers a real Chrome instance with a real US home IP, enabling AI agents to retrieve pages, screenshots, and interact with sites that normally require a logged‑in user. The service includes a simple API key authentication, a free 7‑day trial, and a low‑cost monthly plan. StaticBox aims to simplify web automation for AI agents, supporting multiple MCP clients and integration with popular AI tools.
 
-**Areas:** Company · Browser · Automation · AI-Agent · Cloud
+**Areas:** Company · Browser · Automation · AI Agents · Cloud
 
 ## StaticBox on APIs.io
 
@@ -74,9 +74,9 @@ Everything profiled for StaticBox is published on APIs.io rather than in this re
 
 ### APIs (3)
 
-- [StaticBox Billing API](https://apis.io/apis/staticbox-co/staticbox-co-billing-api/) — The Billing API from StaticBox, for billing.
-- [StaticBox Browser API](https://apis.io/apis/staticbox-co/staticbox-co-browser-api/) — The Browser API from StaticBox, for browser.
-- [StaticBox Start API](https://apis.io/apis/staticbox-co/staticbox-co-start-api/) — The Start API from StaticBox, for start.
+- [StaticBox Billing API](https://apis.io/apis/staticbox-co/staticbox-co-billing-api/) — Billing operations from the StaticBox OpenAPI (https://staticbox.co/openapi.json): card checkout (POST /api/billing/checkout) and x402 payments in Base USDC…
+- [StaticBox Browser API](https://apis.io/apis/staticbox-co/staticbox-co-browser-api/) — Browser operation from the StaticBox OpenAPI (https://staticbox.co/openapi.json): open a page in the persistent hosted Chrome box with POST…
+- [StaticBox Start API](https://apis.io/apis/staticbox-co/staticbox-co-start-api/) — Start operation from the StaticBox OpenAPI (https://staticbox.co/openapi.json): POST /api/start begins a free trial without sign-up and returns an api_key…
 
 ### Published properties
 
@@ -88,18 +88,45 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [StaticBox Agentic Access](https://apis.io/agentic-access/staticbox-co/staticbox-co-agentic-access/)
 
+#### Overlays (3)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [StaticBox Billing Api Overlay](https://apis.io/overlays/staticbox-co/staticbox-co-billing-api-overlay/)
+- [StaticBox Browser Api Overlay](https://apis.io/overlays/staticbox-co/staticbox-co-browser-api-overlay/)
+- [StaticBox Start Api Overlay](https://apis.io/overlays/staticbox-co/staticbox-co-start-api-overlay/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
 
 - [StaticBox API Rules](https://apis.io/rules/staticbox-co/staticbox-co-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [StaticBox Authentication](https://apis.io/security/staticbox-co/staticbox-co-authentication/)
 - [StaticBox Domain Security](https://apis.io/security/staticbox-co/staticbox-co-domain-security/)
+- [StaticBox Vulnerability Disclosure](https://apis.io/security/staticbox-co/staticbox-co-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [StaticBox Scopes](https://apis.io/scopes/staticbox-co/staticbox-co-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [StaticBox Plans Pricing](https://apis.io/plans/staticbox-co/staticbox-co-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [StaticBox Rate Limits](https://apis.io/rate-limits/staticbox-co/staticbox-co-rate-limits/)
 
 ## Where to find this API
 
@@ -107,38 +134,41 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://staticbox.co)
 - [Documentation](https://staticbox.co/docs)
+- [API reference](https://staticbox.co/docs)
+- [Pricing](https://staticbox.co/#pricing)
 - [Security](https://staticbox.co/security)
 - [Terms of service](https://staticbox.co/terms)
 - [Privacy policy](https://staticbox.co/privacy)
+- [GitHub](https://github.com/staticbox-co)
 
 ## API Evangelist rating
 
-**Kin Score 39.4** — developing · rubric 0.27.0 · scored 2026-12-11
+**Kin Score 64.1** — strong · rubric 0.30.0 · scored 2026-12-24
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 44.1 |
-| Contract governance | 65.5 |
-| Operational transparency | 10.5 |
-| Developer ergonomics | 21.4 |
-| Access clarity | 34.2 |
+| Discoverability | 83.9 |
+| Contract quality | 49.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 54.3 |
+| Developer ergonomics | 54.0 |
+| Access clarity | 59.1 |
 
-**Agent readiness 48.5** — agent-ready (gated down from agent-native)
+**Agent readiness 49.7** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | unknown |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | derived (partial credit) |
-| OpenAPI Examples | partial |
-| Rate Limit Signal | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
@@ -150,8 +180,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 48.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/staticbox-co/](https://apis.io/providers/staticbox-co/).
 

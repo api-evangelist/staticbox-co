@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-StaticBox provides a persistent, cloud‑hosted Chrome browser that agents can use to access websites without being blocked as bots. It offers a real Chrome instance with a real US home IP, enabling AI agents to retrieve pages, screenshots, and interact with sites that normally require a logged‑in user. The service includes a simple API key authentication, a free 7‑day trial, and a low‑cost monthly plan. StaticBox aims to simplify web automation for AI agents, supporting multiple MCP clients and integration with popular AI tools.
+StaticBox provides a persistent, cloud‑hosted Chrome browser that agents can use to open websites that often block bots. It offers a real Chrome instance with a real US home IP, enabling AI agents to retrieve pages, screenshots, and interact with sites that normally require a logged‑in user. The service includes a simple API key authentication, a free 7‑day trial, and a low‑cost monthly plan. StaticBox aims to simplify web automation for AI agents, supporting multiple MCP clients and integration with popular AI tools.
 
 **Areas:** Company · Browser · Automation · AI Agents · Cloud
 
@@ -135,7 +135,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://staticbox.co)
 - [Documentation](https://staticbox.co/docs)
 - [API reference](https://staticbox.co/docs)
-- [Pricing](https://staticbox.co/#pricing)
+- [Pricing](https://staticbox.co/pricing?ref=apis_io)
+- [Sign up](https://staticbox.co/start?ref=apis_io)
 - [Security](https://staticbox.co/security)
 - [Terms of service](https://staticbox.co/terms)
 - [Privacy policy](https://staticbox.co/privacy)
@@ -143,32 +144,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 64.1** — strong · rubric 0.30.0 · scored 2026-12-24
+**Kin Score 60.8** — strong · rubric 0.30.0 · scored 2026-12-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 83.9 |
-| Contract quality | 49.1 |
-| Contract governance | 79.1 |
-| Operational transparency | 54.3 |
-| Developer ergonomics | 54.0 |
-| Access clarity | 59.1 |
+| Discoverability | 85.0 |
+| Contract quality | 52.4 |
+| Contract governance | 35.6 |
+| Operational transparency | 57.1 |
+| Developer ergonomics | 54.8 |
+| Access clarity | 61.7 |
 
-**Agent readiness 49.7** — agent-ready (gated down from agent-native)
+**Agent readiness 53.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | — |
+| MCP Server | verified |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | documented (partial credit) |
 | OpenAPI Examples | — |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
-| Agent Skills | unknown |
+| Agent Skills | yes |
 | Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
